@@ -1,0 +1,6 @@
+{
+  "name": "Aura Minimalist Store",
+  "description": "A premium minimalist e-commerce boutique featuring expanded product lines (Apparel, Accessories, Living, Footwear, Beauty, Tech, and Home Decor), full cart operations, order tracking, and a secure admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
